@@ -9,7 +9,10 @@ Use Node.js 22.13 or later. The project has no npm dependencies.
 ```sh
 npm run build
 npm test
+npm run dev
 ```
+
+`npm run dev` serves a local preview at http://localhost:8787, signed in as a test user, with data kept in `dev.sqlite`. It stands in for Sites and is never deployed.
 
 The build emits a self-contained Sites Worker at `dist/server/index.js`, plus its hosting metadata and database migrations. The tests run the built Worker with an in-memory SQLite adapter.
 
